@@ -1,11 +1,11 @@
 [
   {
-    "fecha": "2026-12-04T19:40:23.089651",
+    "fecha": "2026-12-08T22:08:59.643513",
     "precios": {
-      "vaca": 2300,
-      "novillo": 3800,
-      "vaquillona": 3200,
-      "volumen": 6030
+      "vaca": 2180,
+      "novillo": 2650,
+      "vaquillona": 2480,
+      "volumen": 12400
     },
     "tendencia": "ALZA"
   }
